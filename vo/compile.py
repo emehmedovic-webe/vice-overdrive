@@ -25,6 +25,7 @@ Jeder Teil-Ordner ist ein normaler compose-Ordner (edit.json + _roh/). Schreibt 
 from __future__ import annotations
 
 import json
+import re
 import tempfile
 from pathlib import Path
 
@@ -41,22 +42,29 @@ _ENC = ["-c:v", "libx264", "-preset", "medium", "-crf", "21", "-maxrate", "3M", 
 _POP = "\\fscx30\\fscy30\\t(0,180,\\fscx112\\fscy112)\\t(180,300,\\fscx100\\fscy100)"
 
 
+_NUM = re.compile(r"(?<![\w-])(#?\d+)(?![\w-])")
+
+
+def _accent(text: str) -> str:
+    """Zahlen wie „3“ oder „#1“ pink – wie der Streamer-Name in der D1-Überschrift."""
+    return _NUM.sub(lambda m: f"{{\\1c&HA01EFF&}}{m.group(1)}{{\\1c&HFFFFFF&}}", text)
+
+
 def _box(text: str, y: int, end: str, start: str = "0:00:00.00", extra: str = "", fs: int = 0,
          pos: str = "") -> list[str]:
-    """Schwarzer Kasten mit pinkem Rahmen (wie die D1-Überschrift)."""
+    """Schwarzer Kasten mit pinkem Rahmen (wie die D1-Überschrift) – Enis 2026-11-29: alle Texte einheitlich so."""
     tags = (pos or f"\\pos(540,{y})") + (f"\\fs{fs}" if fs else "") + extra
     return [f"Dialogue: 4,{start},{end},HeadFrame,,0,0,0,,{{{tags}}}{text}",
-            f"Dialogue: 5,{start},{end},HeadDark,,0,0,0,,{{{tags}}}{text}"]
+            f"Dialogue: 5,{start},{end},HeadDark,,0,0,0,,{{{tags}}}{_accent(text)}"]
 
 
 def write_banner_ass(path: Path, duration: float, label: str, badge: str, comment: str,
                      font: str = "Inter Display", flash_out: bool = False) -> None:
     """Banner über den ersten Sekunden eines Teils + kleines Abzeichen für den ganzen Teil."""
     b_end = _ts(min(BANNER_SECONDS, duration))
-    lines = [f"Dialogue: 6,0:00:00.00,{b_end},Punch,,0,0,0,,{{\\pos(540,1150)\\fs150\\3c&HA01EFF&"
-             f"\\fad(0,250){_POP}}}{_esc(label)}"]
+    lines = _box(_esc(label.upper()), 1150, b_end, extra=f"\\fad(0,250){_POP}", fs=104)
     if comment:
-        lines += _box(_esc(wrap(comment, 26)), 1330, b_end, extra="\\fad(120,250)", fs=58)
+        lines += _box(_esc(wrap(comment, 26)), 1310, b_end, start="0:00:00.15", extra="\\fad(120,250)", fs=58)
     if badge:
         lines += _box(_esc(badge), 0, _ts(duration), pos="\\an7\\pos(46,46)", fs=52)
     if flash_out:  # weißer Blitz aus dem Teaser blendet hier aus
@@ -72,11 +80,10 @@ def write_title_ass(path: Path, seconds: float, title: str, subtitle: str, font:
     ms_out = int((seconds - FLASH_SECONDS) * 1000)
     end = _ts(seconds)
     exit_ = f"\\t({ms_out - 250},{ms_out + 150},\\fscx170\\fscy170\\alpha&HFF&)"
-    lines = [f"Dialogue: 6,0:00:00.00,{end},Punch,,0,0,0,,{{\\pos(540,800)\\fs120\\3c&HA01EFF&\\bord12"
-             f"{_POP}{exit_}}}{_esc(wrap(title.upper(), 16))}"]
+    lines = _box(_esc(wrap(title.upper(), 18)), 820, end, extra=f"{_POP}{exit_}", fs=88)
     if subtitle:
-        lines += _box(_esc(wrap(subtitle, 26)), 1060, end, start="0:00:00.30",
-                      extra=f"\\fad(150,0)\\t({ms_out - 250},{ms_out + 100},\\alpha&HFF&)", fs=62)
+        lines += _box(_esc(wrap(subtitle, 26)), 1030, end, start="0:00:00.30",
+                      extra=f"\\fad(150,0)\\t({ms_out - 250},{ms_out + 100},\\alpha&HFF&)", fs=60)
     lines.append(_flash(_ts(seconds - FLASH_SECONDS), end, "\\fad(300,0)"))
     path.write_text(_HEADER.format(font=font) + "\n".join(lines) + "\n", encoding="utf-8")
 
