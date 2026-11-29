@@ -1,6 +1,7 @@
 # Schon auf TikTok gepostet (Stand TikTok Studio 2026-11-28 13:02)
 Nie erneut ausliefern. Vor jeder Lieferung hier abgleichen.
 
+- Compilation C01 Trymacs Top 3 (V6, enthält 33 Flughafen, 37 Seekuh, 34 Höllen-Mission – 33 und 34 nie mehr einzeln, 29.11. ca. 22:10)
 - Trymacs Jetski mit Hund (Clip 38, 29.11. ca. 17:10)
 - Trymacs Seekuh (Clip 37, 29.11. 15:43) – 531 Aufrufe/73 Likes nach 1 h
 - Sidney erste Beziehung (Clip 36, 29.11. 15:43)
