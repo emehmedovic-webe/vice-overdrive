@@ -75,6 +75,7 @@ Ablehnen: Nacktheit/Sexuelles (Stripclub, Twerking, Sexszenen; in GTA 6 sehr hä
 - Compilation-Stil (Enis 2026-11-29, freigegeben): unscharfer Teaser mit Titel → weißer Blitz → direkt Platz 3; alle Texte (Titel, PLATZ-Banner ~3,8 s, Kommentar, #-Abzeichen) im D1-Kasten, Zahlen pink.
   (Zwischenkarte mit eigenem Kommentar vor jedem Teil, ein Abspann). Steuerung über `compile.json`, siehe `vo/compile.py`.
 - Einzelclips weiter liefern (Reichweite), Compilations zusätzlich (Bezahlung).
+- Streamer-Mix (Enis 2026-11-29): jede Runde alle aktiven Streamer durchsuchen (Willy, Sidney, Rohat, Eli, Trymacs), nicht nur Trymacs. Gezielte Läufe: `vod.yml -f logins=niklaswilson,sidneyeweka,eligella -f vods=3`.
 - Was gut läuft: GTA-6-Alltag und überraschende Momente (Willy Morgenroutine 616 Aufrufe/117 Likes, Trymacs Lucia 835).
 - Posten: höchstens ein Clip pro Stunde. 6 Clips in 2 Minuten → 4–5 blieben bei 0 Aufrufen und wurden gelöscht.
 - Jede Lieferrunde in neuen Ordner `~/Downloads/CLIPS_<datum>_<HHMM>/` mit `POSTING-PLAN.txt`.
