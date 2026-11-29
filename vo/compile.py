@@ -50,7 +50,7 @@ def _box(text: str, y: int, end: str, start: str = "0:00:00.00", extra: str = ""
 
 
 def write_banner_ass(path: Path, duration: float, label: str, badge: str, comment: str,
-                     font: str = "Inter Display") -> None:
+                     font: str = "Inter Display", flash_out: bool = False) -> None:
     """Banner über den ersten Sekunden eines Teils + kleines Abzeichen für den ganzen Teil."""
     b_end = _ts(min(BANNER_SECONDS, duration))
     lines = [f"Dialogue: 6,0:00:00.00,{b_end},Punch,,0,0,0,,{{\\pos(540,1150)\\fs150\\3c&HA01EFF&"
@@ -59,26 +59,31 @@ def write_banner_ass(path: Path, duration: float, label: str, badge: str, commen
         lines += _box(_esc(wrap(comment, 26)), 1330, b_end, extra="\\fad(120,250)", fs=58)
     if badge:
         lines += _box(_esc(badge), 0, _ts(duration), pos="\\an7\\pos(46,46)", fs=52)
+    if flash_out:  # weißer Blitz aus dem Teaser blendet hier aus
+        lines.append(_flash("0:00:00.00", _ts(0.35), "\\fad(0,300)"))
     path.write_text(_HEADER.format(font=font) + "\n".join(lines) + "\n", encoding="utf-8")
 
 
-REVEAL_SECONDS = 1.1  # so lange läuft der Teaser am Ende scharf
+FLASH_SECONDS = 0.35  # Enis 2026-11-29: kein kurzer scharfer Schnipsel mehr – Blitz führt direkt in Platz 3
 
 
 def write_title_ass(path: Path, seconds: float, title: str, subtitle: str, font: str = "Inter Display") -> None:
-    """Titel über dem unscharfen Teaser; kurz vor dem Scharfwerden fliegt er raus, dazu ein Blitz."""
-    ms_out = int(max(0.6, seconds - REVEAL_SECONDS) * 1000)
-    end = _ts(seconds - REVEAL_SECONDS + 0.3)
-    exit_ = f"\\t({ms_out - 200},{ms_out + 150},\\fscx170\\fscy170\\alpha&HFF&)"
+    """Titel über dem unscharfen Teaser; am Ende fliegt er raus und ein weißer Blitz blendet auf."""
+    ms_out = int((seconds - FLASH_SECONDS) * 1000)
+    end = _ts(seconds)
+    exit_ = f"\\t({ms_out - 250},{ms_out + 150},\\fscx170\\fscy170\\alpha&HFF&)"
     lines = [f"Dialogue: 6,0:00:00.00,{end},Punch,,0,0,0,,{{\\pos(540,800)\\fs120\\3c&HA01EFF&\\bord12"
              f"{_POP}{exit_}}}{_esc(wrap(title.upper(), 16))}"]
     if subtitle:
         lines += _box(_esc(wrap(subtitle, 26)), 1060, end, start="0:00:00.30",
-                      extra=f"\\fad(150,0)\\t({ms_out - 200},{ms_out + 100},\\alpha&HFF&)", fs=62)
-    f0, f1 = _ts(seconds - REVEAL_SECONDS - 0.05), _ts(seconds - REVEAL_SECONDS + 0.3)
-    lines.append(f"Dialogue: 9,{f0},{f1},Big,,0,0,0,,{{\\an7\\pos(0,0)\\p1\\bord0\\shad0\\1c&HFFFFFF&"
-                 f"\\fad(60,260)}}m 0 0 l 1080 0 1080 1920 0 1920{{\\p0}}")
+                      extra=f"\\fad(150,0)\\t({ms_out - 250},{ms_out + 100},\\alpha&HFF&)", fs=62)
+    lines.append(_flash(_ts(seconds - FLASH_SECONDS), end, "\\fad(300,0)"))
     path.write_text(_HEADER.format(font=font) + "\n".join(lines) + "\n", encoding="utf-8")
+
+
+def _flash(start: str, end: str, fade: str) -> str:
+    return (f"Dialogue: 9,{start},{end},Big,,0,0,0,,{{\\an7\\pos(0,0)\\p1\\bord0\\shad0\\1c&HFFFFFF&{fade}}}"
+            "m 0 0 l 1080 0 1080 1920 0 1920{\\p0}")
 
 
 def _outro(t: Path, seconds: float, font: str) -> str:
@@ -143,7 +148,7 @@ def compile_parts(folder: Path, cfg: dict) -> Path:
                          layout=e.get("layout", "split"), hook=e.get("hook"), head_style=e.get("head_style", "dark"))
             n = len(parts) - i
             write_banner_ass(t / f"banner{i}.ass", dur, p.get("label", f"PLATZ {n}"), p.get("badge", f"#{n}"),
-                             p.get("comment", ""), font)
+                             p.get("comment", ""), font, flash_out=bool(teaser_s) and i == 0)
             _run(["-i", f"raw{i}.mp4", "-vf", f"ass=banner{i}.ass,format=yuv420p", *_ENC, f"part{i}.mp4"], t)
             files.append(f"part{i}.mp4")
         if teaser_s:
@@ -151,9 +156,7 @@ def compile_parts(folder: Path, cfg: dict) -> Path:
             write_title_ass(t / "title.ass", teaser_s, spec["title"], spec.get("subtitle", ""), font)
             _run(["-ss", str(float(teaser.get("at", 0))), "-t", str(teaser_s), "-i", f"raw{k}.mp4",
                   "-filter_complex",
-                  "[0:v]split[a][b];[a]boxblur=28:3,eq=brightness=-0.2:saturation=1.3[bl];"
-                  f"[b]format=yuva420p,fade=in:st={teaser_s - REVEAL_SECONDS:.2f}:d=0.3:alpha=1[sh];"
-                  "[bl][sh]overlay=format=auto,ass=title.ass,format=yuv420p[v]",
+                  "[0:v]boxblur=28:3,eq=brightness=-0.2:saturation=1.3,ass=title.ass,format=yuv420p[v]",
                   "-map", "[v]", "-map", "0:a", *_ENC, "teaser.mp4"], t)
             files.insert(0, "teaser.mp4")
         files.append(_outro(t, outro_s, font))
