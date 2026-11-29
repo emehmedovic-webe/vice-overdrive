@@ -35,7 +35,7 @@ from .texts import tiktok_caption_problems
 
 MIN_SECONDS = 61.0  # Creator Rewards zählt nur Videos über 1 Minute
 MAX_SECONDS = 180.0
-BANNER_SECONDS = 2.2
+BANNER_SECONDS = 3.8
 _ENC = ["-c:v", "libx264", "-preset", "medium", "-crf", "21", "-maxrate", "3M", "-bufsize", "3M",
         "-c:a", "aac", "-b:a", "160k", "-ar", "48000", "-ac", "2"]
 _POP = "\\fscx30\\fscy30\\t(0,180,\\fscx112\\fscy112)\\t(180,300,\\fscx100\\fscy100)"
