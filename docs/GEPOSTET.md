@@ -1,6 +1,7 @@
 # Schon auf TikTok gepostet (Stand TikTok Studio 2026-11-28 13:02)
 Nie erneut ausliefern. Vor jeder Lieferung hier abgleichen.
 
+- Trymacs Jetski mit Hund (Clip 38, 29.11. ca. 17:10)
 - Trymacs Seekuh (Clip 37, 29.11. 15:43) – 531 Aufrufe/73 Likes nach 1 h
 - Sidney erste Beziehung (Clip 36, 29.11. 15:43)
 - Trymacs Lucia tot / Was hat sie gemacht (Clip 32, 28.11. ca. 13:50)

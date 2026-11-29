@@ -62,12 +62,22 @@ def write_banner_ass(path: Path, duration: float, label: str, badge: str, commen
     path.write_text(_HEADER.format(font=font) + "\n".join(lines) + "\n", encoding="utf-8")
 
 
+REVEAL_SECONDS = 1.1  # so lange läuft der Teaser am Ende scharf
+
+
 def write_title_ass(path: Path, seconds: float, title: str, subtitle: str, font: str = "Inter Display") -> None:
-    end = _ts(seconds)
-    lines = [f"Dialogue: 6,0:00:00.00,{end},Punch,,0,0,0,,{{\\pos(540,660)\\fs112\\3c&HA01EFF&{_POP}}}"
-             f"{_esc(wrap(title.upper(), 16))}"]
+    """Titel über dem unscharfen Teaser; kurz vor dem Scharfwerden fliegt er raus, dazu ein Blitz."""
+    ms_out = int(max(0.6, seconds - REVEAL_SECONDS) * 1000)
+    end = _ts(seconds - REVEAL_SECONDS + 0.3)
+    exit_ = f"\\t({ms_out - 200},{ms_out + 150},\\fscx170\\fscy170\\alpha&HFF&)"
+    lines = [f"Dialogue: 6,0:00:00.00,{end},Punch,,0,0,0,,{{\\pos(540,800)\\fs120\\3c&HA01EFF&\\bord12"
+             f"{_POP}{exit_}}}{_esc(wrap(title.upper(), 16))}"]
     if subtitle:
-        lines += _box(_esc(wrap(subtitle, 26)), 880, end, start="0:00:00.25", extra="\\fad(150,0)", fs=60)
+        lines += _box(_esc(wrap(subtitle, 26)), 1060, end, start="0:00:00.30",
+                      extra=f"\\fad(150,0)\\t({ms_out - 200},{ms_out + 100},\\alpha&HFF&)", fs=62)
+    f0, f1 = _ts(seconds - REVEAL_SECONDS - 0.05), _ts(seconds - REVEAL_SECONDS + 0.3)
+    lines.append(f"Dialogue: 9,{f0},{f1},Big,,0,0,0,,{{\\an7\\pos(0,0)\\p1\\bord0\\shad0\\1c&HFFFFFF&"
+                 f"\\fad(60,260)}}m 0 0 l 1080 0 1080 1920 0 1920{{\\p0}}")
     path.write_text(_HEADER.format(font=font) + "\n".join(lines) + "\n", encoding="utf-8")
 
 
@@ -140,8 +150,11 @@ def compile_parts(folder: Path, cfg: dict) -> Path:
             k = int(teaser.get("part", len(parts) - 1))
             write_title_ass(t / "title.ass", teaser_s, spec["title"], spec.get("subtitle", ""), font)
             _run(["-ss", str(float(teaser.get("at", 0))), "-t", str(teaser_s), "-i", f"raw{k}.mp4",
-                  "-vf", "drawbox=x=0:y=520:w=iw:h=460:color=black@0.96:t=fill,ass=title.ass,format=yuv420p",
-                  *_ENC, "teaser.mp4"], t)
+                  "-filter_complex",
+                  "[0:v]split[a][b];[a]boxblur=28:3,eq=brightness=-0.2:saturation=1.3[bl];"
+                  f"[b]format=yuva420p,fade=in:st={teaser_s - REVEAL_SECONDS:.2f}:d=0.3:alpha=1[sh];"
+                  "[bl][sh]overlay=format=auto,ass=title.ass,format=yuv420p[v]",
+                  "-map", "[v]", "-map", "0:a", *_ENC, "teaser.mp4"], t)
             files.insert(0, "teaser.mp4")
         files.append(_outro(t, outro_s, font))
         inputs = [x for f in files for x in ("-i", f)]
