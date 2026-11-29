@@ -72,6 +72,7 @@ Ablehnen: Nacktheit/Sexuelles (Stripclub, Twerking, Sexszenen; in GTA 6 sehr hä
 ## Wachstum und Monetarisierung (Enis 2026-11-29)
 - Ziel: Creator Rewards (mind. 10.000 Follower, 100.000 Aufrufe in 30 Tagen, nur Videos über 1 Minute, originaler Inhalt).
 - Deshalb neues Format: `python3 -m vo compile <ordner>` baut aus mehreren compose-Ordnern eine Compilation über 61 s
+- Compilation-Stil (Enis 2026-11-29, freigegeben): unscharfer Teaser mit Titel → weißer Blitz → direkt Platz 3; alle Texte (Titel, PLATZ-Banner ~3,8 s, Kommentar, #-Abzeichen) im D1-Kasten, Zahlen pink.
   (Zwischenkarte mit eigenem Kommentar vor jedem Teil, ein Abspann). Steuerung über `compile.json`, siehe `vo/compile.py`.
 - Einzelclips weiter liefern (Reichweite), Compilations zusätzlich (Bezahlung).
 - Was gut läuft: GTA-6-Alltag und überraschende Momente (Willy Morgenroutine 616 Aufrufe/117 Likes, Trymacs Lucia 835).
