@@ -1,6 +1,19 @@
-# Schon auf TikTok gepostet (Stand TikTok Studio 2026-11-26 10:28)
+# Schon auf TikTok gepostet (Stand TikTok Studio 2026-11-28 13:02)
 Nie erneut ausliefern. Vor jeder Lieferung hier abgleichen.
 
+- Trymacs Lucia tot / Was hat sie gemacht (Clip 32, 28.11. ca. 13:50)
+- Trymacs 3 von 10 Blumen-Mission (Clip 31, 28.11. ca. 13:50)
+- Trymacs fast tot, keine Heilung (Clip 30, 28.11. 13:02)
+- Trymacs Crash + Tasche (Clip 29, 28.11. 13:02)
+- Rohat Beziehung retten (Clip 28, 28.11. 13:01)
+- Trymacs Autopilot/Kinomodus (Clip 27, 28.11. 13:01)
+- Rohat Fehlgeschlagen / Kordell (Clip 26, 28.11. 13:01)
+- Sidney Raphinha/Bühl Pack (Clip 25, 28.11. 13:00)
+- Sidney FC 27 Icon Puyol (Clip 24, 28.11. 11:40)
+- Willy FC Charlton-Icon (Clip 23, 28.11. 11:40)
+- Trymacs leuchtendes Wesen / Elden-Ring-Boss (Clip 22, 28.11. 11:40)
+- Sidney Wasserflugzeug Landing-Checklist (Clip 21, 28.11. 11:39)
+- Willy Morgenroutine Kettlebells (Clip 20, 28.11. 11:39)
 - Trymacs leuchtender Baum im Wald (25.11. 20:12, Duplikat 26.11. 10:01)
 - Rohat Flughafen drei Sterne (25.11. 20:12, Duplikat 26.11. 10:01)
 - Trymacs Flucht drei Sterne "Warum machen die das im Spiel" (26.11. 09:36)
@@ -15,4 +28,6 @@ Nie erneut ausliefern. Vor jeder Lieferung hier abgleichen.
 - Monte Segelyacht (23.11. 12:23)
 
 
-Wieder gelöscht (dürfen nach Stil-Auswahl neu geliefert werden): Rohat Fehlgeschlagen, Rohat SUV-Crash, Rohat Außer Gefecht (Clips 11, 12, 16, von Enis am 26.11. gelöscht)
+Wieder gelöscht (dürfen nach Stil-Auswahl neu geliefert werden): Rohat SUV-Crash (Clip 12) und Rohat Außer Gefecht (alter Clip 16, Neuschnitt liegt in CLIPS_2026-11-26_NEU, noch nicht gepostet), von Enis am 26.11. gelöscht. Rohat Fehlgeschlagen ist als Clip 26 wieder online.
+
+Stand 28.11. 13:02: bester neuer Clip Willy Morgenroutine (616 Aufrufe, 117 Likes = 19 % Like-Rate), danach Sidney Wasserflugzeug (251/31).
