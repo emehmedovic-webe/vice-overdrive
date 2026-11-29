@@ -1137,10 +1137,10 @@ class SplitFormatTest(unittest.TestCase):
             self.assertEqual((info["width"], info["height"]), (1080, 1920))
             self.assertAlmostEqual(info["duration"], 2.5, delta=0.2)
 
-    def test_compile_counts_cards_and_outro(self):
+    def test_compile_counts_teaser_and_outro(self):
         from vo.compile import planned_seconds
         parts = [{"start": 0.0, "end": 20.0}, {"start": 5.0, "end": 30.0}]
-        self.assertAlmostEqual(planned_seconds(parts, 1.2, 2.5), 20 + 25 + 2.4 + 2.5)
+        self.assertAlmostEqual(planned_seconds(parts, 2.5, 2.5), 20 + 25 + 2.5 + 2.5)
 
     def test_compile_refuses_under_one_minute(self):
         from vo.compile import compile_parts

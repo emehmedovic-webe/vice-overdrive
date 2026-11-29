@@ -1,8 +1,10 @@
 # Schon auf TikTok gepostet (Stand TikTok Studio 2026-11-28 13:02)
 Nie erneut ausliefern. Vor jeder Lieferung hier abgleichen.
 
+- Trymacs Seekuh (Clip 37, 29.11. 15:43) – 531 Aufrufe/73 Likes nach 1 h
+- Sidney erste Beziehung (Clip 36, 29.11. 15:43)
 - Trymacs Lucia tot / Was hat sie gemacht (Clip 32, 28.11. ca. 13:50)
-- Trymacs 3 von 10 Blumen-Mission (Clip 31, 28.11. ca. 13:50)
+- Trymacs 3 von 10 Blumen-Mission (Clip 31, 28.11. 14:09, blieb bei 1 Aufruf, am 29.11. nicht mehr in der Liste)
 - Trymacs fast tot, keine Heilung (Clip 30, 28.11. 13:02)
 - Trymacs Crash + Tasche (Clip 29, 28.11. 13:02)
 - Rohat Beziehung retten (Clip 28, 28.11. 13:01)
