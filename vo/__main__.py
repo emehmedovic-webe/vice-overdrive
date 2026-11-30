@@ -116,6 +116,8 @@ def main(argv=None) -> None:
     vm.add_argument("--logins", default="", help="Komma-getrennte Twitch-Logins (leer = alle)")
     cp = sub.add_parser("compose", help="Format v3 aus Rohmaterial (_roh/source.mp4 + words.json) und edit.json bauen")
     cp.add_argument("folder", type=Path)
+    cl = sub.add_parser("compile", help="Compilation über 60 s aus mehreren compose-Ordnern (compile.json)")
+    cl.add_argument("folder", type=Path)
     pb = sub.add_parser("publish"); pb.add_argument("target", choices=["youtube", "tiktok"])
     pb.add_argument("--live", action="store_true", help="Wirklich veröffentlichen (nur freigegebene)")
     st = sub.add_parser("selftest"); st.add_argument("--out", default="selftest-out")
@@ -185,6 +187,9 @@ def main(argv=None) -> None:
     elif a.cmd == "compose":
         from .compose import compose
         print(compose(a.folder, cfg))
+    elif a.cmd == "compile":
+        from .compile import compile_parts
+        print(compile_parts(a.folder, cfg))
     elif a.cmd == "youtube-check":
         from .youtube_check import check
         return check(cfg["youtube_channel"])

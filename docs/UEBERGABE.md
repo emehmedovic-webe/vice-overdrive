@@ -64,5 +64,20 @@ Ablehnen: Nacktheit/Sexuelles (Stripclub, Twerking, Sexszenen; in GTA 6 sehr hä
 - Rohat-Clips 11, 12, 16 wurden von Enis wieder gelöscht und dürfen im neuen Stil neu geliefert werden. 16 ist in D1 neu geliefert (2026-11-26 abends). Für 11 und 12 fehlt das Rohmaterial mit `words.json` lokal.
 - 2026-11-26 abends neu geliefert (D1): 16 Rohat außer Gefecht, 17 Trymacs Angelrute statt Stinger, 18 Trymacs 300 km/h im Verkehr (aus `vod-momente-2026-11-26_1804`). Nicht geliefert, weil zu schwach: Rohat „Fliegen ist meine Disziplin“ (`xrohat_2935536679_14h49m39s`, Facecam statisch, Landung nicht zu sehen). Export 14:35 komplett abgelehnt.
 - 2026-11-27 geliefert in `~/Downloads/CLIPS_2026-11-27/`: 20 Willy GTA-Disziplin (Kettlebells), 21 Sidney Wasserflugzeug-Landung, 22 Trymacs Elden-Ring-Boss. Zurückgestellt: Rohat „Niko Bellic Comeback“ (`tiktok-export-2026-11-27_1853/13`, fast nur Zwischensequenz mit englischem Spielton, Rohat sagt kaum etwas) – Enis am 2026-11-27: weglassen. Reine Zwischensequenzen mit wenig Streamer-Reaktion grundsätzlich nicht schneiden.
+- 2026-11-28 geliefert in `~/Downloads/CLIPS_2026-11-27/`: 23 Willy Charlton-Icon (FC-Pack), 24 Sidney Icon Puyol, 25 Sidney Raphinha/Bühl, 26 Rohat Fehlgeschlagen (Neuschnitt von altem Clip 11, Quelle `vod-momente-2026-11-27_2124/xrohat_2935536679_20h42m51s`; alte Version nach `_ALT_vorher/`), 27 Trymacs Autopilot/Kinomodus, 28 Rohat Beziehung retten, 29 Trymacs Crash + Tasche, 30 Trymacs keine Heilung. Rohat-Clip 12 (SUV) weiter ohne Rohmaterial.
+- Blur-Boxen brauchen mindestens 90 px Höhe (sonst bricht ffmpegs boxblur ab).
 - PR #7: YouTube-Check, offen.
 - Secrets liegen nur als GitHub-Repo-Secrets (Twitch, YouTube, TikTok). Nie ins Repo schreiben.
+
+## Wachstum und Monetarisierung (Enis 2026-11-29)
+- Ziel: Creator Rewards (mind. 10.000 Follower, 100.000 Aufrufe in 30 Tagen, nur Videos über 1 Minute, originaler Inhalt).
+- Deshalb neues Format: `python3 -m vo compile <ordner>` baut aus mehreren compose-Ordnern eine Compilation über 61 s
+- Compilation-Stil (Enis 2026-11-29, freigegeben): unscharfer Teaser mit Titel → weißer Blitz → direkt Platz 3; alle Texte (Titel, PLATZ-Banner ~3,8 s, Kommentar, #-Abzeichen) im D1-Kasten, Zahlen pink.
+  (Zwischenkarte mit eigenem Kommentar vor jedem Teil, ein Abspann). Steuerung über `compile.json`, siehe `vo/compile.py`.
+- Einzelclips weiter liefern (Reichweite), Compilations zusätzlich (Bezahlung).
+- Streamer-Rotation (Enis 2026-11-30, mit Nachdruck): Eli, Sidney, Willy bevorzugen („die bringen mehr“), abwechselnd liefern, Trymacs höchstens jeder dritte Clip. Gezielt: `vod.yml -f logins=eligella,sidneyeweka,niklaswilson -f vods=3`.
+- Was gut läuft: GTA-6-Alltag und überraschende Momente (Willy Morgenroutine 616 Aufrufe/117 Likes, Trymacs Lucia 835).
+- Posten: höchstens ein Clip pro Stunde. 6 Clips in 2 Minuten → 4–5 blieben bei 0 Aufrufen und wurden gelöscht.
+- Jede Lieferrunde in neuen Ordner `~/Downloads/CLIPS_<datum>_<HHMM>/` mit `POSTING-PLAN.txt`.
+- 2026-11-28/29 geliefert: 31 Blumen-Mission, 32 Lucia (beide gepostet), 33 Flughafen, 34 Höllen-Mission,
+  36 Sidney erste Beziehung, 37 Trymacs Seekuh, C01 Trymacs Top 3 (Compilation aus 33/37/34).

@@ -1137,6 +1137,26 @@ class SplitFormatTest(unittest.TestCase):
             self.assertEqual((info["width"], info["height"]), (1080, 1920))
             self.assertAlmostEqual(info["duration"], 2.5, delta=0.2)
 
+    def test_compile_counts_teaser_and_outro(self):
+        from vo.compile import planned_seconds
+        parts = [{"start": 0.0, "end": 20.0}, {"start": 5.0, "end": 30.0}]
+        self.assertAlmostEqual(planned_seconds(parts, 2.5, 2.5), 20 + 25 + 2.5 + 2.5)
+
+    def test_compile_refuses_under_one_minute(self):
+        from vo.compile import compile_parts
+        with tempfile.TemporaryDirectory() as tmp:
+            base = Path(tmp)
+            (base / "a").mkdir()
+            (base / "a" / "edit.json").write_text(json.dumps(
+                {"streamer": "trymacs", "start": 0, "end": 20, "headline": "x"}), encoding="utf-8")
+            (base / "c").mkdir()
+            (base / "c" / "compile.json").write_text(json.dumps(
+                {"parts": [{"folder": "../a"}], "caption": "Ein kurzer Test.",
+                 "tags": ["#gta6", "#trymacs", "#gaming"]}), encoding="utf-8")
+            with self.assertRaises(SystemExit) as ctx:
+                compile_parts(base / "c", load_config())
+            self.assertIn("1 Minute", str(ctx.exception))
+
 
 if __name__ == "__main__":
     unittest.main()

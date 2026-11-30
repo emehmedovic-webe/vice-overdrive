@@ -31,3 +31,11 @@ When making project changes, preserve existing work and inspect the current bran
 ## Clip-Suche (Enis 2026-11-25)
 
 Zuerst VODs (`vod.yml`, letzte Streams mehrerer Tage), danach Twitch-Clips (`export.yml`). Prio 1 sind GTA-6-Momente, Prio 2 andere lustige Momente derselben Streamer (auch Nicht-GTA). Es gibt immer etwas Brauchbares: immer liefern statt „nichts gefunden“ zu melden. Der Inhaltsfilter (keine Nacktheit/Sexuelles) gilt weiter. Siehe `sourcing` in `config.json`.
+
+## Streamer-Rotation (Enis 2026-11-30, verbindlich)
+
+Eli (`eligella`), Sidney (`sidneyeweka`) und Willy (`niklaswilson`) bevorzugen – „die bringen mehr“. Lieferungen und Posting-Pläne wechseln die Streamer ab; Trymacs höchstens jeder dritte Clip, nie mehrere Trymacs am Stück, Rohat dazwischen. Zuerst gezielt für die drei suchen (`vod.yml`/`export.yml` mit `logins=eligella,sidneyeweka,niklaswilson`, auch `any_game`/`all_time`). Gibt es für sie nichts Brauchbares, das offen sagen statt nur mit Trymacs aufzufüllen. Eli hat keine Facecam-Box in `config.json` → `facecam` pro Clip in `edit.json` setzen.
+
+## Lieferung und Posting (Enis 2026-11-28/29)
+
+Jede Runde in einen neuen Ordner `~/Downloads/CLIPS_<datum>_<HHMM>/` mit `POSTING-PLAN.txt`. Höchstens ein Post pro Stunde – mehrere Uploads in derselben Minute blieben bei 0 Aufrufen. Für Creator Rewards (nur Videos über 1 Minute) zusätzlich Compilations mit `python -m vo compile` (Stil: siehe `docs/UEBERGABE.md`).
