@@ -35,7 +35,7 @@ Zuerst VODs (`vod.yml`, letzte Streams mehrerer Tage), danach Twitch-Clips (`exp
 ## Inhalte + Streamer-Rotation (Enis 2026-11-30, verbindlich, ersetzt „nur GTA“)
 
 Es muss **nicht immer GTA** sein: jeder wirklich coole Moment zählt – andere Spiele, IRL, Collabs (z. B. Willy mit Coach Lim). Lieber mehr Clips liefern; der Inhaltsfilter gilt unverändert. GTA-Alltagsmomente laufen weiterhin am besten, reine FC-Pack-Openings ohne Reaktion eher nicht.
-Eli (`eligella`), Sidney (`sidneyeweka`), Willy (`niklaswilson`) und Mert (`mertabimula`, seit 2026-11-30) bevorzugen und abwechseln; Trymacs höchstens jeder dritte Clip, nie zwei am Stück. Gibt es von den dreien kein GTA, das offen sagen statt mit FC oder Trymacs aufzufüllen. Eli hat keine Facecam-Box in `config.json` → `facecam` pro Clip in `edit.json` setzen.
+Eli (`eligella`), Sidney (`sidneyeweka`), Willy (`niklaswilson`) und Mert (`mertabimula`, seit 2026-11-30) bevorzugen und abwechseln; Trymacs höchstens jeder dritte Clip, nie zwei am Stück. Gibt es von ihnen nichts Brauchbares, das offen sagen statt mit Trymacs aufzufüllen. Eli hat keine Facecam-Box in `config.json` → `facecam` pro Clip in `edit.json` setzen.
 
 ## Lieferung und Posting (Enis 2026-11-28/29)
 
