@@ -32,10 +32,10 @@ When making project changes, preserve existing work and inspect the current bran
 
 Zuerst VODs (`vod.yml`, letzte Streams mehrerer Tage), danach Twitch-Clips (`export.yml`). Prio 1 sind GTA-6-Momente, Prio 2 andere lustige Momente derselben Streamer (auch Nicht-GTA). Es gibt immer etwas Brauchbares: immer liefern statt „nichts gefunden“ zu melden. Der Inhaltsfilter (keine Nacktheit/Sexuelles) gilt weiter. Siehe `sourcing` in `config.json`.
 
-## Nur GTA + Streamer-Rotation (Enis 2026-11-30, verbindlich)
+## Inhalte + Streamer-Rotation (Enis 2026-11-30, verbindlich, ersetzt „nur GTA“)
 
-Der Account ist ein GTA-6-Account (Bio „GTA 6 auf Deutsch“): **nur GTA-Clips**. Daten vom 30.11.: GTA-Alltag 684–875 Aufrufe, FC-Pack-Openings 51–234. FC-Packs nur bei einem wirklich außergewöhnlichen Moment.
-Innerhalb von GTA Eli (`eligella`), Sidney (`sidneyeweka`), Willy (`niklaswilson`) und Mert (`mertabimula`, seit 2026-11-30) bevorzugen und abwechseln; Trymacs höchstens jeder dritte Clip, nie zwei am Stück. Gibt es von den dreien kein GTA, das offen sagen statt mit FC oder Trymacs aufzufüllen. Eli hat keine Facecam-Box in `config.json` → `facecam` pro Clip in `edit.json` setzen.
+Es muss **nicht immer GTA** sein: jeder wirklich coole Moment zählt – andere Spiele, IRL, Collabs (z. B. Willy mit Coach Lim). Lieber mehr Clips liefern; der Inhaltsfilter gilt unverändert. GTA-Alltagsmomente laufen weiterhin am besten, reine FC-Pack-Openings ohne Reaktion eher nicht.
+Eli (`eligella`), Sidney (`sidneyeweka`), Willy (`niklaswilson`) und Mert (`mertabimula`, seit 2026-11-30) bevorzugen und abwechseln; Trymacs höchstens jeder dritte Clip, nie zwei am Stück. Gibt es von den dreien kein GTA, das offen sagen statt mit FC oder Trymacs aufzufüllen. Eli hat keine Facecam-Box in `config.json` → `facecam` pro Clip in `edit.json` setzen.
 
 ## Lieferung und Posting (Enis 2026-11-28/29)
 
