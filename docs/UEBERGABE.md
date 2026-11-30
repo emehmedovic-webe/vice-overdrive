@@ -75,6 +75,7 @@ Ablehnen: Nacktheit/Sexuelles (Stripclub, Twerking, Sexszenen; in GTA 6 sehr hä
 - Compilation-Stil (Enis 2026-11-29, freigegeben): unscharfer Teaser mit Titel → weißer Blitz → direkt Platz 3; alle Texte (Titel, PLATZ-Banner ~3,8 s, Kommentar, #-Abzeichen) im D1-Kasten, Zahlen pink.
   (Zwischenkarte mit eigenem Kommentar vor jedem Teil, ein Abspann). Steuerung über `compile.json`, siehe `vo/compile.py`.
 - Einzelclips weiter liefern (Reichweite), Compilations zusätzlich (Bezahlung).
+- Nur GTA (Enis 2026-11-30): FC-Packs liefen mit 51–234 Aufrufen klar schlechter als GTA-Alltag (684–875) und passen nicht zur Bio. Max. 1 Post/Stunde, 3–4/Tag.
 - Streamer-Rotation (Enis 2026-11-30, mit Nachdruck): Eli, Sidney, Willy bevorzugen („die bringen mehr“), abwechselnd liefern, Trymacs höchstens jeder dritte Clip. Gezielt: `vod.yml -f logins=eligella,sidneyeweka,niklaswilson -f vods=3`.
 - Was gut läuft: GTA-6-Alltag und überraschende Momente (Willy Morgenroutine 616 Aufrufe/117 Likes, Trymacs Lucia 835).
 - Posten: höchstens ein Clip pro Stunde. 6 Clips in 2 Minuten → 4–5 blieben bei 0 Aufrufen und wurden gelöscht.

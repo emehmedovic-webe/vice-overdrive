@@ -32,10 +32,11 @@ When making project changes, preserve existing work and inspect the current bran
 
 Zuerst VODs (`vod.yml`, letzte Streams mehrerer Tage), danach Twitch-Clips (`export.yml`). Prio 1 sind GTA-6-Momente, Prio 2 andere lustige Momente derselben Streamer (auch Nicht-GTA). Es gibt immer etwas Brauchbares: immer liefern statt „nichts gefunden“ zu melden. Der Inhaltsfilter (keine Nacktheit/Sexuelles) gilt weiter. Siehe `sourcing` in `config.json`.
 
-## Streamer-Rotation (Enis 2026-11-30, verbindlich)
+## Nur GTA + Streamer-Rotation (Enis 2026-11-30, verbindlich)
 
-Eli (`eligella`), Sidney (`sidneyeweka`) und Willy (`niklaswilson`) bevorzugen – „die bringen mehr“. Lieferungen und Posting-Pläne wechseln die Streamer ab; Trymacs höchstens jeder dritte Clip, nie mehrere Trymacs am Stück, Rohat dazwischen. Zuerst gezielt für die drei suchen (`vod.yml`/`export.yml` mit `logins=eligella,sidneyeweka,niklaswilson`, auch `any_game`/`all_time`). Gibt es für sie nichts Brauchbares, das offen sagen statt nur mit Trymacs aufzufüllen. Eli hat keine Facecam-Box in `config.json` → `facecam` pro Clip in `edit.json` setzen.
+Der Account ist ein GTA-6-Account (Bio „GTA 6 auf Deutsch“): **nur GTA-Clips**. Daten vom 30.11.: GTA-Alltag 684–875 Aufrufe, FC-Pack-Openings 51–234. FC-Packs nur bei einem wirklich außergewöhnlichen Moment.
+Innerhalb von GTA Eli (`eligella`), Sidney (`sidneyeweka`), Willy (`niklaswilson`) und Mert (`mertabimula`, seit 2026-11-30) bevorzugen und abwechseln; Trymacs höchstens jeder dritte Clip, nie zwei am Stück. Gibt es von den dreien kein GTA, das offen sagen statt mit FC oder Trymacs aufzufüllen. Eli hat keine Facecam-Box in `config.json` → `facecam` pro Clip in `edit.json` setzen.
 
 ## Lieferung und Posting (Enis 2026-11-28/29)
 
-Jede Runde in einen neuen Ordner `~/Downloads/CLIPS_<datum>_<HHMM>/` mit `POSTING-PLAN.txt`. Höchstens ein Post pro Stunde – mehrere Uploads in derselben Minute blieben bei 0 Aufrufen. Für Creator Rewards (nur Videos über 1 Minute) zusätzlich Compilations mit `python -m vo compile` (Stil: siehe `docs/UEBERGABE.md`).
+Jeder Clip bekommt einen eigenen Ordner **direkt in `~/Downloads`** (kein Sammelordner, keine Unterordner), benannt nach geplantem Posting-Zeitpunkt: `<YYYY-MM-DD>_<HH-MM>_<NN>_<streamer>_<thema>/` mit nur Video und Caption darin (Enis 2026-11-30), z. B. `2026-11-30_19-00_50_willy_morgenroutine/`. Die Reihenfolge ergibt sich aus dem Namen; den Plan zusätzlich in der Benachrichtigung nennen. Höchstens ein Post pro Stunde und 3–4 pro Tag – kurz hintereinander hochgeladene Videos blieben bei ~0 Aufrufen (31/32, 36/37, 45–48). Posting-Plan mit Uhrzeiten schreiben. Für Creator Rewards (nur Videos über 1 Minute) zusätzlich Compilations mit `python -m vo compile` (Stil: siehe `docs/UEBERGABE.md`).
