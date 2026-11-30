@@ -25,6 +25,7 @@ GAME_H = H - CAM_H
 # Stil "pip": Facecam-Kasten oben, Überschrift darunter.
 PIP_W, PIP_MAX_H, PIP_Y = 760, 560, 110
 PIP_HEAD_Y = 760
+FACE_HEAD_Y = 1560  # layout "face": Überschrift im unteren Drittel
 ASSETS = Path(__file__).resolve().parent.parent / "assets" / "outro"
 
 _HEADER = """[Script Info]
@@ -170,9 +171,18 @@ def render_split(src: Path, out: Path, *, start: float, duration: float, facecam
     """facecam = {x, y, w, h} im auf 1920x1080 skalierten Quellbild. game_x = linker Rand des Gameplay-Ausschnitts.
 
     layout "split": Facecam oben (1080x750), Gameplay unten.
+    layout "face": nur der Facecam-Ausschnitt bildfüllend (für Clips ohne Gameplay).
     layout "pip": Gameplay im ganzen Bild, Facecam komplett als Kasten oben (Enis 2026-11-23: Stil abwechseln,
     Streamer immer ganz sichtbar).
     """
+    if layout == "face":
+        # Enis 2026-11-30: ohne Gameplay (Just Chatting/IRL) nur das Gesicht bildfüllend + Schrift, nichts doppelt.
+        return _render(src, out, start=start, duration=duration, facecam=facecam, headline=headline, words=words,
+                       bubbles=bubbles, punch=punch, blur=blur, outro_seconds=outro_seconds, font=font,
+                       max_bitrate=max_bitrate, head_y=FACE_HEAD_Y, hook=hook, head_style=head_style,
+                       layout_vf=lambda fx, fy, fw, fh: (
+                           f"[s2]nullsink;[s1]crop={fw}:{fh}:{fx}:{fy},"
+                           f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H}"))
     if layout == "pip":
         gw = 608  # 9:16 aus 1080 Höhe
         gx = int(max(0, min(1920 - gw, (1920 - gw) / 2 if game_x is None else game_x)))

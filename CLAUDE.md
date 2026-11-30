@@ -36,6 +36,7 @@ Zuerst VODs (`vod.yml`, letzte Streams mehrerer Tage), danach Twitch-Clips (`exp
 
 Es muss **nicht immer GTA** sein: jeder wirklich coole Moment zählt – andere Spiele, IRL, Collabs (z. B. Willy mit Coach Lim). Lieber mehr Clips liefern; der Inhaltsfilter gilt unverändert. GTA-Alltagsmomente laufen weiterhin am besten, reine FC-Pack-Openings ohne Reaktion eher nicht.
 Eli (`eligella`), Sidney (`sidneyeweka`), Willy (`niklaswilson`) und Mert (`mertabimula`, seit 2026-11-30) bevorzugen und abwechseln; Trymacs höchstens jeder dritte Clip, nie zwei am Stück. Gibt es von ihnen nichts Brauchbares, das offen sagen statt mit Trymacs aufzufüllen. Eli hat keine Facecam-Box in `config.json` → `facecam` pro Clip in `edit.json` setzen.
+**Ohne Gameplay** (Just Chatting, IRL): `"layout": "face"` – nur das Gesicht bildfüllend mit Überschrift und Untertiteln, nichts doppelt (Enis 2026-11-30). `facecam` = Ausschnitt um Streamer (und Gesprächspartner), Chat-Overlay außen vor.
 
 ## Lieferung und Posting (Enis 2026-11-28/29)
 
