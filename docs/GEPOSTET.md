@@ -1,6 +1,7 @@
 # Schon auf TikTok gepostet (Stand TikTok Studio 2026-11-28 13:02)
 Nie erneut ausliefern. Vor jeder Lieferung hier abgleichen.
 
+- Mert verläuft sich in GTA 6 im Parkhaus (Clip 51, 30.11. 19:10)
 - Mert shoppt in GTA 6 eine Lederjacke (Clip 50, 30.11. ca. 16:45)
 - Sidney verpasst nachts die Ausfahrt und fliegt von der Brücke (Clip 49, 30.11. ca. 15:10)
 - Sidney zweite Icon Koeman, springt vom Stuhl (Clip 47, 30.11.)
