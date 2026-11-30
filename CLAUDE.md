@@ -35,8 +35,8 @@ Zuerst VODs (`vod.yml`, letzte Streams mehrerer Tage), danach Twitch-Clips (`exp
 ## Nur GTA + Streamer-Rotation (Enis 2026-11-30, verbindlich)
 
 Der Account ist ein GTA-6-Account (Bio „GTA 6 auf Deutsch“): **nur GTA-Clips**. Daten vom 30.11.: GTA-Alltag 684–875 Aufrufe, FC-Pack-Openings 51–234. FC-Packs nur bei einem wirklich außergewöhnlichen Moment.
-Innerhalb von GTA Eli (`eligella`), Sidney (`sidneyeweka`) und Willy (`niklaswilson`) bevorzugen und abwechseln; Trymacs höchstens jeder dritte Clip, nie zwei am Stück. Gibt es von den dreien kein GTA, das offen sagen statt mit FC oder Trymacs aufzufüllen. Eli hat keine Facecam-Box in `config.json` → `facecam` pro Clip in `edit.json` setzen.
+Innerhalb von GTA Eli (`eligella`), Sidney (`sidneyeweka`), Willy (`niklaswilson`) und Mert (`mertabimula`, seit 2026-11-30) bevorzugen und abwechseln; Trymacs höchstens jeder dritte Clip, nie zwei am Stück. Gibt es von den dreien kein GTA, das offen sagen statt mit FC oder Trymacs aufzufüllen. Eli hat keine Facecam-Box in `config.json` → `facecam` pro Clip in `edit.json` setzen.
 
 ## Lieferung und Posting (Enis 2026-11-28/29)
 
-Jede Runde in einen neuen Ordner `~/Downloads/CLIPS_<datum>_<HHMM>/` mit `POSTING-PLAN.txt`. Höchstens ein Post pro Stunde und 3–4 pro Tag – kurz hintereinander hochgeladene Videos blieben bei ~0 Aufrufen (31/32, 36/37, 45–48). Posting-Plan mit Uhrzeiten schreiben. Für Creator Rewards (nur Videos über 1 Minute) zusätzlich Compilations mit `python -m vo compile` (Stil: siehe `docs/UEBERGABE.md`).
+Jede Runde in einen neuen Ordner `~/Downloads/CLIPS_<datum>_<HHMM>/` mit `POSTING-PLAN.txt`. Jeder Clip-Unterordner beginnt mit der Uhrzeit, zu der er gepostet werden soll: `<HH-MM>_<NN>_<streamer>_<thema>` (Enis 2026-11-30), z. B. `19-00_50_willy_morgenroutine`. Höchstens ein Post pro Stunde und 3–4 pro Tag – kurz hintereinander hochgeladene Videos blieben bei ~0 Aufrufen (31/32, 36/37, 45–48). Posting-Plan mit Uhrzeiten schreiben. Für Creator Rewards (nur Videos über 1 Minute) zusätzlich Compilations mit `python -m vo compile` (Stil: siehe `docs/UEBERGABE.md`).
