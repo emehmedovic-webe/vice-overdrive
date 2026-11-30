@@ -1,6 +1,10 @@
 # Schon auf TikTok gepostet (Stand TikTok Studio 2026-11-28 13:02)
 Nie erneut ausliefern. Vor jeder Lieferung hier abgleichen.
 
+- Sidney zweite Icon Koeman, springt vom Stuhl (Clip 47, 30.11.)
+- Trymacs stürzt mit Absicht mit dem Flugzeug ab (Clip 45, 30.11.)
+- Willy Icon Barnes nach langem Warten auf Walkout (Clip 46, 30.11. ca. 10:20)
+- Willy als erster Streamer Ronaldo (Clip 48, 30.11. ca. 10:20)
 - Compilation C01 Trymacs Top 3 (V6, enthält 33 Flughafen, 37 Seekuh, 34 Höllen-Mission – 33 und 34 nie mehr einzeln, 29.11. ca. 22:10)
 - Trymacs Jetski mit Hund (Clip 38, 29.11. ca. 17:10)
 - Trymacs Seekuh (Clip 37, 29.11. 15:43) – 531 Aufrufe/73 Likes nach 1 h
