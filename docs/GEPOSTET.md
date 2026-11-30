@@ -1,6 +1,7 @@
 # Schon auf TikTok gepostet (Stand TikTok Studio 2026-11-28 13:02)
 Nie erneut ausliefern. Vor jeder Lieferung hier abgleichen.
 
+- Sidney verpasst nachts die Ausfahrt und fliegt von der Brücke (Clip 49, 30.11. ca. 15:10)
 - Sidney zweite Icon Koeman, springt vom Stuhl (Clip 47, 30.11.)
 - Trymacs stürzt mit Absicht mit dem Flugzeug ab (Clip 45, 30.11.)
 - Willy Icon Barnes nach langem Warten auf Walkout (Clip 46, 30.11. ca. 10:20)
