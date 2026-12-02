@@ -38,6 +38,14 @@ Es muss **nicht immer GTA** sein: jeder wirklich coole Moment zählt – andere 
 Eli (`eligella`), Sidney (`sidneyeweka`), Willy (`niklaswilson`) und Mert (`mertabimula`, seit 2026-11-30) bevorzugen und abwechseln; Trymacs höchstens jeder dritte Clip, nie zwei am Stück. Gibt es von ihnen nichts Brauchbares, das offen sagen statt mit Trymacs aufzufüllen. Eli hat keine Facecam-Box in `config.json` → `facecam` pro Clip in `edit.json` setzen.
 **Ohne Gameplay** (Just Chatting, IRL): `"layout": "face"` – nur das Gesicht bildfüllend mit Überschrift und Untertiteln, nichts doppelt (Enis 2026-11-30). `facecam` = Ausschnitt um Streamer (und Gesprächspartner), Chat-Overlay außen vor.
 
+## Nur aufregende Clips (Enis 2026-12-02, verbindlich)
+
+Jeder Clip braucht einen **Höhepunkt mit starker Streamer-Reaktion**: Rage Quit, Ausraster, Lachanfall, Schreien, Fassungslosigkeit oder einen wirklich lustigen Satz – und im Bild muss etwas passieren. Clips, in denen der Streamer kaum redet oder ruhig plaudert, fliegen raus, auch bei gutem Gameplay. Der Höhepunkt wird in den ersten Sekunden angeteasert. Lieber kein Clip als ein langweiliger.
+
+## Immer alles durchgucken (Enis 2026-12-02, verbindlich)
+
+Jede Runde prüft **alle aktiven Streamer** (Mert, Willy, Sidney, Eli, Rohat, Trymacs) in **allen Quellen**: neue VODs (`vod.yml`), neue Twitch-Clips (`export.yml`, `any_game`, `all_recent`) und neue **YouTube-Uploads**. Nichts überspringen. YouTube-Material wird erst geschnitten, wenn Enis die Rechte bestätigt hat; bis dahin dieselbe Szene auf Twitch suchen und den Fund melden.
+
 ## Express-Spur (Enis 2026-12-02: schneller als die Konkurrenz)
 
 Die stündliche Runde startet tagsüber selbst einen Export (`export.yml` mit `logins=mertabimula,niklaswilson,sidneyeweka,eligella`, `any_game=true`, `all_recent=true`), sofern keiner läuft. Jede stündliche Runde prüft das neueste Release zuerst auf **frische** Momente (heute gestreamt). Ein starker frischer Moment wird **sofort** geschnitten und mit dem nächsten freien Slot (≥ 1 Std. nach dem letzten Post, im Tagesfenster) geliefert, Push „JETZT posten“ + SendUserFile (landet auch auf dem Handy). Die Vortags-Planung bleibt die Basis.
