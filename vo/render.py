@@ -302,7 +302,19 @@ def render_short(brief: dict, hook: str, out_dir: Path, cfg: dict, base_dir: Pat
     info = probe(out_dir / "short.mp4")
     if (info["width"], info["height"], info["video_codec"]) != (W, H, "h264"):
         raise RuntimeError(f"Unerwartetes Videoformat: {info}")
+    _keep_raw(src, out_dir, start, words, r)  # auch ohne Facecam-Box Rohmaterial behalten (Mert/Eli)
     return {"video": info, "rights": rights, "file": "short.mp4"}
+
+
+def _keep_raw(src: Path, out_dir: Path, start: float, words: list[dict], r: dict) -> None:
+    """Rohschnitt + Wortliste für die Feinarbeit mit `vo compose` – wird nie gepostet."""
+    import json
+    subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-nostdin", "-y", "-ss", str(start),
+                    "-t", str(float(r.get("max_seconds", 64))), "-i", str(src), "-c", "copy", "rohschnitt.mp4"],
+                   cwd=out_dir, check=False, env=media_env())
+    (out_dir / "words.json").write_text(json.dumps(
+        [{**w, "start": round(w["start"] - start, 3), "end": round(w["end"] - start, 3)} for w in words
+         if w["start"] >= start], ensure_ascii=False), encoding="utf-8")
 
 
 def _render_split_short(src: Path, out_dir: Path, brief: dict, hook: str, start: float, duration: float,
@@ -320,13 +332,7 @@ def _render_split_short(src: Path, out_dir: Path, brief: dict, hook: str, start:
                  bubbles=brief.get("bubbles") or [], punch=brief.get("punch") or [],
                  outro_seconds=outro, font=r.get("headline_font", "Inter Display"),
                  max_bitrate=r.get("max_video_bitrate") or "6M")
-    # Rohmaterial für die Feinarbeit (eigene Überschrift/Kommentare) – wird nie gepostet.
-    subprocess.run(["ffmpeg", "-hide_banner", "-loglevel", "error", "-nostdin", "-y", "-ss", str(start),
-                    "-t", str(float(r.get("max_seconds", 64))), "-i", str(src), "-c", "copy", "rohschnitt.mp4"],
-                   cwd=out_dir, check=False, env=media_env())
-    (out_dir / "words.json").write_text(json.dumps(
-        [{**w, "start": round(w["start"] - start, 3), "end": round(w["end"] - start, 3)} for w in words
-         if w["start"] >= start], ensure_ascii=False), encoding="utf-8")
+    _keep_raw(src, out_dir, start, words, r)
     info = probe(out_dir / "short.mp4")
     if (info["width"], info["height"], info["video_codec"]) != (1080, 1920, "h264"):
         raise RuntimeError(f"Unerwartetes Videoformat: {info}")
