@@ -10,7 +10,7 @@ Erwartet <ordner>/_roh/source.mp4, <ordner>/_roh/words.json und <ordner>/edit.js
   "caption": "Monte quatscht den Wachmann freundlich an und greift dann zum Elektroschocker.",
   "tags": ["#gta6", "#montanablack", "#elektroschocker"],
   "facecam": {...}, "game_x": 203,           # optional, sonst aus config.json
-  "layout": "split" | "pip",                 # pip = Gameplay ganz, Facecam als Kasten oben
+  "layout": "split" | "pip" | "face",        # pip = Gameplay ganz, Facecam als Kasten oben; face = nur Gesicht (ohne Gameplay)
   "blur": [{"x": 700, "y": 950, "w": 540, "h": 100}]   # optional: eingebrannte Fremd-Untertitel verwischen
 }
 Zeiten von bubbles/punch relativ zum Ausschnittsanfang. Schreibt video.mp4 + caption.txt.

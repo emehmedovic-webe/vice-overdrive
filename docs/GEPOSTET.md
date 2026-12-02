@@ -1,6 +1,13 @@
 # Schon auf TikTok gepostet (Stand TikTok Studio 2026-11-28 13:02)
 Nie erneut ausliefern. Vor jeder Lieferung hier abgleichen.
 
+- Mert Easter Egg Sonnensystem (Clip 55, 1.12. 18:37)
+- Sidney Schlägerei auf dem Balkon (Clip 54, 1.12. 16:55)
+- Willy guter Hausmann? (Clip 53, 1.12. 16:11)
+- Willy Urus-Beef mit Eli (Clip 52, 30.11. ca. 22:30)
+- Mert verläuft sich in GTA 6 im Parkhaus (Clip 51, 30.11. 19:10)
+- Mert shoppt in GTA 6 eine Lederjacke (Clip 50, 30.11. ca. 16:45)
+- Sidney verpasst nachts die Ausfahrt und fliegt von der Brücke (Clip 49, 30.11. ca. 15:10)
 - Sidney zweite Icon Koeman, springt vom Stuhl (Clip 47, 30.11.)
 - Trymacs stürzt mit Absicht mit dem Flugzeug ab (Clip 45, 30.11.)
 - Willy Icon Barnes nach langem Warten auf Walkout (Clip 46, 30.11. ca. 10:20)

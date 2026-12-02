@@ -158,12 +158,18 @@
         "active": true,
         "proof": "mündlich im Stream angesagt, bestätigt von Enis am 2026-11-30",
         "required_tags": [],
-        "notes": "Von Enis am 2026-11-30 hinzugefügt (Clips erlaubt laut Enis). Facecam-Box noch nicht vermessen → pro Clip facecam in edit.json setzen.",
+        "notes": "Von Enis am 2026-11-30 hinzugefügt (Clips erlaubt laut Enis). Facecam-Box 2026-12-02 vermessen (oben rechts).",
         "creator_confirmation": {
           "type": "verbal_stream_permission",
           "confirmed_by": "Enis",
           "date": "2026-11-30",
           "note": "Streamer sagt im Stream öffentlich: Clips sind okay, solange nichts erfunden wird."
+        },
+        "facecam": {
+          "x": 1465,
+          "y": 165,
+          "w": 450,
+          "h": 250
         }
       }
     ]
