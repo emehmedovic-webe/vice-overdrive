@@ -42,6 +42,10 @@ Eli (`eligella`), Sidney (`sidneyeweka`), Willy (`niklaswilson`) und Mert (`mert
 
 Jeder Clip braucht einen **Höhepunkt mit starker Streamer-Reaktion**: Rage Quit, Ausraster, Lachanfall, Schreien, Fassungslosigkeit oder einen wirklich lustigen Satz – und im Bild muss etwas passieren. Clips, in denen der Streamer kaum redet oder ruhig plaudert, fliegen raus, auch bei gutem Gameplay. Der Höhepunkt wird in den ersten Sekunden angeteasert. Lieber kein Clip als ein langweiliger.
 
+## Ziel: Viralität, jedes Thema (Enis 2026-12-02, verbindlich)
+
+Egal welches Spiel oder Thema – GTA, andere Spiele, IRL, Collabs mit Gästen in den Streams (z. B. Rohat mit Ada). Einziges Kriterium: Der Moment muss das Potenzial haben, viral zu gehen (starke Reaktion, Action, Lacher, Drama ohne Beleidigungen). Neue Streamer außerhalb der Freigabeliste werden vorgeschlagen und erst nach Enis' Bestätigung der Clip-Erlaubnis aufgenommen.
+
 ## Immer alles durchgucken (Enis 2026-12-02, verbindlich)
 
 Jede Runde prüft **alle aktiven Streamer** (Mert, Willy, Sidney, Eli, Rohat, Trymacs) in **allen Quellen**: neue VODs (`vod.yml`), neue Twitch-Clips (`export.yml`, `any_game`, `all_recent`) und neue **YouTube-Uploads**. Nichts überspringen. YouTube-Material wird erst geschnitten, wenn Enis die Rechte bestätigt hat; bis dahin dieselbe Szene auf Twitch suchen und den Fund melden.
