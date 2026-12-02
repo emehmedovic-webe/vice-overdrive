@@ -102,8 +102,9 @@ jobs:
           ALL_RECENT: ${{ inputs.all_recent && '--all-recent' || '' }}
           REDO: ${{ inputs.redo || '' }}
           ALL_TIME: ${{ inputs.all_time && '--all-time' || '' }}
-          ANY_GAME: ${{ inputs.any_game && '--any-game' || '' }}
-          LOGINS: ${{ inputs.logins || '' }}
+          # Zeitplan (alle 30 Min.): Express-Spur – alle Spiele, bevorzugte Streamer (Enis 2026-12-02: schneller als die Konkurrenz)
+          ANY_GAME: ${{ (inputs.any_game || github.event_name == 'schedule') && '--any-game' || '' }}
+          LOGINS: ${{ inputs.logins || (github.event_name == 'schedule' && 'mertabimula,niklaswilson,sidneyeweka,eligella') || '' }}
         run: |
           export PATH="${RUNNER_TEMP}/vice-overdrive-venv/bin:$PATH"
           python3 -m vo export --out tiktok-export --limit "${LIMIT:-15}" --per-streamer "${PER_STREAMER:-2}" ${ALL_RECENT} ${ALL_TIME} ${ANY_GAME} --logins "${LOGINS}" --redo "${REDO}"

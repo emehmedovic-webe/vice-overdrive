@@ -38,6 +38,10 @@ Es muss **nicht immer GTA** sein: jeder wirklich coole Moment zählt – andere 
 Eli (`eligella`), Sidney (`sidneyeweka`), Willy (`niklaswilson`) und Mert (`mertabimula`, seit 2026-11-30) bevorzugen und abwechseln; Trymacs höchstens jeder dritte Clip, nie zwei am Stück. Gibt es von ihnen nichts Brauchbares, das offen sagen statt mit Trymacs aufzufüllen. Eli hat keine Facecam-Box in `config.json` → `facecam` pro Clip in `edit.json` setzen.
 **Ohne Gameplay** (Just Chatting, IRL): `"layout": "face"` – nur das Gesicht bildfüllend mit Überschrift und Untertiteln, nichts doppelt (Enis 2026-11-30). `facecam` = Ausschnitt um Streamer (und Gesprächspartner), Chat-Overlay außen vor.
 
+## Express-Spur (Enis 2026-12-02: schneller als die Konkurrenz)
+
+Der geplante Export (alle 30 Min.) sucht alle Spiele bei Mert, Willy, Sidney und Eli. Jede stündliche Runde prüft das neueste Release zuerst auf **frische** Momente (heute gestreamt). Ein starker frischer Moment wird **sofort** geschnitten und mit dem nächsten freien Slot (≥ 1 Std. nach dem letzten Post, im Tagesfenster) geliefert, Push „JETZT posten“ + SendUserFile (landet auch auf dem Handy). Die Vortags-Planung bleibt die Basis.
+
 ## Lieferung und Posting (Enis 2026-11-28/29)
 
 Jeder Clip bekommt einen eigenen Ordner **direkt in `~/Downloads`** (kein Sammelordner, keine Unterordner), benannt nach geplantem Posting-Zeitpunkt: `<YYYY-MM-DD>_<HH-MM>_<NN>_<streamer>_<thema>/` mit nur Video und Caption darin (Enis 2026-11-30), z. B. `2026-11-30_19-00_50_willy_morgenroutine/`. Die Reihenfolge ergibt sich aus dem Namen; den Plan zusätzlich in der Benachrichtigung nennen. Höchstens ein Post pro Stunde und 3–4 pro Tag – kurz hintereinander hochgeladene Videos blieben bei ~0 Aufrufen (31/32, 36/37, 45–48). Posting-Plan mit Uhrzeiten schreiben. **Wochenplan (Enis 2026-12-01):** Dienstag und Freitag (Schule) Posting ab 15:00 → 15, 17, 19, 21 Uhr; alle anderen Tage ab 9:00 → 9, 11, 13, 15 (+17) Uhr. Clips immer **am Vortag** fertig machen und für den Folgetag einplanen. Für Creator Rewards (nur Videos über 1 Minute) zusätzlich Compilations mit `python -m vo compile` (Stil: siehe `docs/UEBERGABE.md`).
