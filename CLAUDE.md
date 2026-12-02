@@ -40,7 +40,7 @@ Eli (`eligella`), Sidney (`sidneyeweka`), Willy (`niklaswilson`) und Mert (`mert
 
 ## Express-Spur (Enis 2026-12-02: schneller als die Konkurrenz)
 
-Der geplante Export (alle 30 Min.) sucht alle Spiele bei Mert, Willy, Sidney und Eli. Jede stündliche Runde prüft das neueste Release zuerst auf **frische** Momente (heute gestreamt). Ein starker frischer Moment wird **sofort** geschnitten und mit dem nächsten freien Slot (≥ 1 Std. nach dem letzten Post, im Tagesfenster) geliefert, Push „JETZT posten“ + SendUserFile (landet auch auf dem Handy). Die Vortags-Planung bleibt die Basis.
+Die stündliche Runde startet tagsüber selbst einen Export (`export.yml` mit `logins=mertabimula,niklaswilson,sidneyeweka,eligella`, `any_game=true`, `all_recent=true`), sofern keiner läuft. Jede stündliche Runde prüft das neueste Release zuerst auf **frische** Momente (heute gestreamt). Ein starker frischer Moment wird **sofort** geschnitten und mit dem nächsten freien Slot (≥ 1 Std. nach dem letzten Post, im Tagesfenster) geliefert, Push „JETZT posten“ + SendUserFile (landet auch auf dem Handy). Die Vortags-Planung bleibt die Basis.
 
 ## Lieferung und Posting (Enis 2026-11-28/29)
 
