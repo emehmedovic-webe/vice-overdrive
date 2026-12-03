@@ -1166,3 +1166,11 @@ def test_censor_keeps_first_letter():
     from vo.split_render import censor
     assert censor("Scheiße, ich bin gefickt") == "S******, ich bin g******"
     assert censor("Das ist insane") == "Das ist insane"
+
+
+class ComposeTeaserTests(unittest.TestCase):
+    def test_peak_off_and_fixed(self):
+        from pathlib import Path
+        from vo.compose import _peak
+        self.assertIsNone(_peak(Path("/nicht/da.mp4"), 2.0, 20.0, False))
+        self.assertEqual(_peak(Path("/nicht/da.mp4"), 2.0, 20.0, 7.5), 9.5)
