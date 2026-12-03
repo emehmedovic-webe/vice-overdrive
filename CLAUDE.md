@@ -42,6 +42,14 @@ Eli (`eligella`), Sidney (`sidneyeweka`), Willy (`niklaswilson`) und Mert (`mert
 
 Jeder Clip braucht einen **Höhepunkt mit starker Streamer-Reaktion**: Rage Quit, Ausraster, Lachanfall, Schreien, Fassungslosigkeit oder einen wirklich lustigen Satz – und im Bild muss etwas passieren. Clips, in denen der Streamer kaum redet oder ruhig plaudert, fliegen raus, auch bei gutem Gameplay. Der Höhepunkt wird in den ersten Sekunden angeteasert. Lieber kein Clip als ein langweiliger.
 
+## Clip-Format für mehr Aufrufe (Enis 2026-12-03, verbindlich)
+
+- **10–20 Sekunden** (höchstens ~25), alles ohne Höhepunkt wegschneiden – kurze Clips werden zu Ende geschaut und loopen.
+- **Höhepunkt zuerst:** `vo compose` setzt automatisch den lautesten Moment (1,6 s) vor den Clip (`"teaser"` in edit.json: Zahl = fester Zeitpunkt, `false` = aus).
+- **Kein Abspann** mehr (Standard; `"outro": true` nur auf Wunsch) – der Abspann senkt die Durchschau-Rate.
+- **Überschrift macht neugierig**, bleibt aber wahr („… und dann passiert das“ statt nüchterner Beschreibung).
+- Caption endet mit einer kurzen Frage an die Zuschauer, um Kommentare anzuregen.
+
 ## Ziel: Viralität, jedes Thema (Enis 2026-12-02, verbindlich)
 
 Egal welches Spiel oder Thema – GTA, andere Spiele, IRL, Collabs mit Gästen in den Streams (z. B. Rohat mit Ada). Einziges Kriterium: Der Moment muss das Potenzial haben, viral zu gehen (starke Reaktion, Action, Lacher, Drama ohne Beleidigungen). Neue Streamer außerhalb der Freigabeliste werden vorgeschlagen und erst nach Enis' Bestätigung der Clip-Erlaubnis aufgenommen.
