@@ -1,6 +1,7 @@
 # Schon auf TikTok gepostet (Stand TikTok Studio 2026-11-28 13:02)
 Nie erneut ausliefern. Vor jeder Lieferung hier abgleichen.
 
+- Sidney zieht seine dritte Icon (Clip 65, 8.12. ca. 16:45)
 - Trymacs sieht in GTA 6 etwas im Sumpf – Bigfoot? (Clip 67, 7.12.)
 - Mert zündet in Minecraft TNT (Clip 66, ca. 4.–7.12.)
 - Willy erklärt, warum er nicht Ski fährt (Clip 60, 3.12. ca. 10:35)
