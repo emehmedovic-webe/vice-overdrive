@@ -171,6 +171,21 @@
           "w": 450,
           "h": 250
         }
+      },
+      {
+        "twitch_login": "eliasn97",
+        "name": "EliasN97",
+        "youtube_handle": "@EliasN97",
+        "active": true,
+        "proof": "Clips erlaubt laut Enis, bestätigt 2026-12-09",
+        "required_tags": [],
+        "notes": "Von Enis am 2026-12-09 freigegeben (inkl. YouTube-Videos, z. B. Gaming-Olympiaden). Facecam pro Clip in edit.json.",
+        "creator_confirmation": {
+          "type": "verbal_stream_permission",
+          "confirmed_by": "Enis",
+          "date": "2026-12-09",
+          "note": "Clips erlaubt, solange nichts erfunden wird; gilt laut Enis auch für YouTube-Videos."
+        }
       }
     ]
   },
