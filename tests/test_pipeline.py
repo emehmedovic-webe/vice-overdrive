@@ -93,7 +93,7 @@ class RadarTests(unittest.TestCase):
     def test_live_allowlist_is_german_only(self):
         from vo import allowlist
         active = {s["twitch_login"] for s in allowlist.streamers(GTA6_ONLY)}
-        self.assertEqual(active, {"eligella", "xrohat", "trymacs", "sidneyeweka", "niklaswilson", "mertabimula"})
+        self.assertEqual(active, {"eligella", "xrohat", "trymacs", "sidneyeweka", "niklaswilson", "mertabimula", "eliasn97"})
 
     def test_dedupe_merges_same_vod_window_and_same_id(self):
         groups = dedupe([clip("x", "1", 10), clip("y", "1", 20, offset=115), clip("z", "1", 5, offset=500, title="anders"),
@@ -170,7 +170,7 @@ class RadarTests(unittest.TestCase):
             r = run_radar(CFG, Path(tmp) / "s.json", Path(tmp) / "r", client=Helix("i", "s", fetch=FakeTwitch()),
                           now=NOW, youtube=YouTubeReader(api_key="k", fetch=fake_yt))
             yt = [c for c in r["top"] if c["platform"] == "youtube"]
-            self.assertEqual({c["id"] for c in yt}, {"yt:UUIShowSpeed1", "yt:UUMontanaBlack1", "yt:UUEligella1", "yt:UUTrymacs1"})
+            self.assertEqual({c["id"] for c in yt}, {"yt:UUIShowSpeed1", "yt:UUMontanaBlack1", "yt:UUEligella1", "yt:UUTrymacs1", "yt:UUEliasN971"})
             self.assertEqual(r["top"][0]["id"], "yt:UUIShowSpeed1")   # meiste Aufrufe vorn
             self.assertEqual(r["top"][0]["streamer_login"], "ishowspeed")
             self.assertEqual(r["youtube"]["missing_handles"], ["@xQc"])
